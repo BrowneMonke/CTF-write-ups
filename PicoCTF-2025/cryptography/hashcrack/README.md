@@ -5,7 +5,7 @@ A company stored a secret message on a server which got breached due to the admi
 Additional details will be available after launching your challenge instance.
 
 ## Solution
-akshat@vbox-akshat:~$ nc verbal-sleep.picoctf.net 58883
+~$ nc verbal-sleep.picoctf.net 58883
 Welcome!! Looking For the Secret?
 
 We have identified a hash: 482c811da5d5b4bc6d497ffa98491e38
@@ -19,4 +19,5 @@ Correct! You've cracked the SHA-1 hash with no secret found!
 Almost there!! Crack this hash: 916e8c4f79b25028c9e467f1eb8eee6d6bbdff965f9928310ad30a8d88697745
 Enter the password for the identified hash: qwerty098
 Correct! You've cracked the SHA-256 hash with a secret found. 
-The flag is: picoCTF{UseStr0nG_h@shEs_&PaSswDs!_eb2f8459}
+\
+The flag is: picoCTF{***}

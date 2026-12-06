@@ -1,0 +1,35 @@
+# Even RSA CAN BE BROKEN???
+
+## Description
+ This service provides you an encrypted flag. Can you decrypt it with just N & e?
+
+## Solution
+
+### Given data
+```
+akshat@vbox-akshat:~/even_rsa_can_be_broken$ nc verbal-sleep.picoctf.net 59055
+N: 17424218657402090610582318451502172738337444430772972136292745544767906584318488401002625346646351645189277378699003810464126268012783788505396974994982786
+e: 65537
+cyphertext: 15685574835822680054155940272243002361365440278498160893128500944614633786405672028595251013294643557099798973232871238791832719541071610547040823613990233
+```
+### Given encryption code
+```
+encrypt.py
+```
+
+### Decryption script
+```
+decrypt_flag.py
+```
+
+Upon running the decryption scrip, the flag is revealed:
+```
+~$ python3 solution.py 
+[*] Exploiting even Modulus (N)...
+[+] Found p: 2
+[+] Found q: 8712109328701045305291159225751086369168722215386486068146372772383953292159244200501312673323175822594638689349501905232063134006391894252698487497491393
+[*] Decrypting...
+
+[+] FLAG:
+picoCTF{***}
+```

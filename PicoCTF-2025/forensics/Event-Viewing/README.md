@@ -20,7 +20,7 @@ After a few clicks the entry "Totally_Legit_Software" showed up. I decided to in
 The event right after this one had the ```event ID 1033``` (Msi installation log), and contained a base64 encoded string:
 	```
 	base64: cGljb0NURntFdjNudF92aTN3djNyXw==
-	decoded: picoCTF{Ev3nt_vi3wv3r_
+	decoded: picoCTF{***
 	```
 
 * __Step 3:__ Knowing now that the flag is hidden in base64 strings, I looked for logs containing "==" (two consecutive equal to-signs) and found another entry with ```event ID 4657```, signifying the creation of a registry value.\
@@ -28,17 +28,17 @@ The description showed that "Totally_Legit_Software" had created a custom_shutdo
 This log also contained a base64 string:
 	```
 	base64: MXNfYV9wcjN0dHlfdXMzZnVsXw==
-	decoded: 1s_a_pr3tty_us3ful_
+	decoded: ***
 	```
 
 * __Step 4:__ Looking further into logs containing "\==" yielded no results. The first two logs were the only one containing "\==". Using the clue from the previous step, I filtered on "shutdown.exe" and came accross an entry logged approx. an hour after the first two events.
 This shutdown event (```event ID 1074```) contained the last part of the flag:
 	```
 	base64: dDAwbF84MWJhM2ZlOX0=
-	decoded: t00l_81ba3fe9}
+	decoded: ***}
 	```
 
 The three parts combined together:
 ```
-picoCTF{Ev3nt_vi3wv3r_1s_a_pr3tty_us3ful_t00l_81ba3fe9}
+picoCTF{***}
 ```

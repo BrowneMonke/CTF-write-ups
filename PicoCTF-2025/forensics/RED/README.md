@@ -49,5 +49,5 @@ b4,b,lsb,xy         .. file: 0421 Alliant compact executable not stripped
 ```
 The second line revealed a base64 encoded text, which translated to the flag:
 ```
-picoCTF{r3d_1s_th3_ult1m4t3_cur3_f0r_54dn355_}
+picoCTF{***}
 ```
