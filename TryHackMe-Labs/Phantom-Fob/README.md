@@ -206,7 +206,7 @@ for file in logs/can_log_idle logs/can_log_button_interactions logs/can_log_sim_
     sort -n
 done
 ```
-Output divided in parts for readability and partially ommitted to save space:
+Output divided in parts for readability and partially omitted to save space:
 ```
 logs/can_log_idle
 17 2CC
