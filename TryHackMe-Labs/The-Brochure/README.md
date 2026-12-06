@@ -19,6 +19,6 @@ Using my OSINT Instagram account, I looked up the hotel's name and found an acco
 I checked out Vera's profile and found a ```base64``` encoded string posted in 3 parts.
 
 ### 3. The flag
-Upon decoding the base64 string with the command ```echo "VEhNe1YzckBzX2FDQzB1bnRfaDRzX2IzM25fZjB1bmQhfQ==" | base64 -d```, the flag is revealed:
+Upon decoding the base64 string with the command ```echo "<encoded string>" | base64 -d```, the flag is revealed:
 \
-```THM{V3r@s_aCC0unt_h4s_b33n_f0und!}```
+```THM{***}```
