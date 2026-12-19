@@ -18,7 +18,7 @@ Upon confirming the target's presence, a thorough port scan of the target using 
 3. unknown  (29536)
 ```
 
-Browsing to port ```8080``` leads to a web interface of the fob, allowing the user lock the vehicle, blow its horn and arm/disarm the immobiliser.
+Browsing to port ```8080``` leads to a web interface of the fob, allowing the user lock to the vehicle, blow its horn and arm/disarm the immobiliser.
 
 Port ```29536``` is the default port for ```socketcand```, which gives raw TCP access to the vehicle's CAN bus. By connecting to this bus, the traffic can be analysed in order to reverse-engineer and forge an unlock command.
 
